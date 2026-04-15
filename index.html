@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aurelia Estates curates cinematic waterfront villas and sky residences, offering private viewings, turnkey ownership, and discreet concierge services.">
+  <title>Aurelia Estates – Cinematic Luxury Residences</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#" class="site-nav__brand">
+          <span class="site-nav__brand-mark"></span>
+          <span class="site-nav__brand-text">Aurelia Estates</span>
+        </a>
+        <button type="button" class="site-nav__toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="site-nav__bar"></span>
+          <span class="site-nav__bar"></span>
+          <span class="site-nav__bar"></span>
+        </button>
+        <ul id="primary-navigation" class="site-nav__links">
+          <li>
+            <a href="#featured" class="site-nav__link">Residences</a>
+          </li>
+          <li>
+            <a href="#why" class="site-nav__link">Experiences</a>
+          </li>
+          <li>
+            <a href="#about" class="site-nav__link">About</a>
+          </li>
+          <li>
+            <a href="#journal" class="site-nav__link">Journal</a>
+          </li>
+        </ul>
+        <div class="site-nav__actions">
+          <a href="#cta" class="site-nav__link site-nav__link--muted">+1 (212) 555‑0147</a>
+          <a href="#cta" class="btn btn--ghost site-nav__cta">Request a call</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__background">
+        <div class="hero__bg-media parallax-bg"></div>
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__copy fade-in-up">
+          <p class="eyebrow">Private coastal residences</p>
+          <h1 id="hero-title" class="hero__title">Live where architecture meets the horizon.</h1>
+          <p class="hero__subtitle">Aurelia Estates curates cinematic villas, penthouses, and sky residences across the world’s most coveted coastlines—fully furnished, meticulously serviced, and ready when you are.</p>
+          <div class="hero__actions">
+            <a href="#cta" class="btn btn--primary">Schedule private viewing</a>
+            <a href="#featured" class="btn btn--ghost">Explore residences</a>
+          </div>
+          <div class="hero__meta">
+            <div class="hero__stat">
+              <span class="hero__stat-number">2,400+</span>
+              <span class="hero__stat-label">Families settled worldwide</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number">4.9</span>
+              <span class="hero__stat-label">Average client rating</span>
+            </div>
+          </div>
+        </div>
+        <aside class="hero__panel fade-in-up" aria-label="Highlighted villa">
+          <article class="card hero-card">
+            <header class="hero-card__header">
+              <div class="hero-card__chips">
+                <span class="chip chip--soft">Lakefront villa</span>
+                <span class="chip chip--outline">780 m²</span>
+              </div>
+              <p class="hero-card__location">Verbier, Swiss Alps</p>
+              <h2 class="hero-card__title">Aurora Ridge Residence</h2>
+            </header>
+            <div class="hero-card__media">
+              <img src="./images/image.png" alt="Aurora Ridge lakefront residence at dusk">
+              <button type="button" class="hero-card__tour">
+                <span class="hero-card__tour-icon" aria-hidden="true"></span>
+                <span class="hero-card__tour-label">View 3D tour</span>
+              </button>
+            </div>
+            <div class="hero-card__body">
+              <p class="hero-card__price">From <strong>€8.7M</strong> · turnkey, furnished</p>
+              <ul class="hero-card__meta">
+                <li>5 bedrooms</li>
+                <li>Infinity pool</li>
+                <li>Private dock</li>
+              </ul>
+              <div class="hero-card__timeline">
+                <span class="hero-card__timeline-label">Acquisition in 30 days</span>
+                <div class="hero-card__timeline-bar">
+                  <span class="hero-card__timeline-fill"></span>
+                </div>
+                <span class="hero-card__timeline-caption">Legal, financing & concierge handled end‑to‑end.</span>
+              </div>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section id="featured" class="section section--featured fade-in-up">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Curated collection</p>
+          <h2 class="section__title">Featured residences</h2>
+          <p class="section__subtitle">Each home is hand‑selected for its architecture, light, and connection to the landscape.</p>
+        </header>
+        <div class="properties-grid">
+          <article class="property-card card">
+            <div class="property-card__image-wrapper">
+              <img src="./images/image.png" alt="Modern cliffside villa overlooking the ocean">
+              <div class="property-card__badges">
+                <span class="chip chip--solid">New</span>
+                <span class="chip chip--soft">Cliffside</span>
+              </div>
+            </div>
+            <div class="property-card__body">
+              <p class="property-card__location">Amalfi Coast, Italy</p>
+              <h3 class="property-card__title">La Scogliera Sky Villa</h3>
+              <ul class="property-card__meta">
+                <li>4 beds</li>
+                <li>5 baths</li>
+                <li>640 m²</li>
+              </ul>
+              <p class="property-card__price">From €6.2M</p>
+              <a href="#cta" class="property-card__link">View private brochure</a>
+            </div>
+          </article>
+          <article class="property-card card">
+            <div class="property-card__image-wrapper">
+              <img src="./images/image.png" alt="Glass penthouse with city skyline views">
+              <div class="property-card__badges">
+                <span class="chip chip--soft">Penthouse</span>
+                <span class="chip chip--soft">Skyline</span>
+              </div>
+            </div>
+            <div class="property-card__body">
+              <p class="property-card__location">Dubai Marina, UAE</p>
+              <h3 class="property-card__title">Horizon Crown Penthouse</h3>
+              <ul class="property-card__meta">
+                <li>3 beds</li>
+                <li>4 baths</li>
+                <li>520 m²</li>
+              </ul>
+              <p class="property-card__price">From $5.1M</p>
+              <a href="#cta" class="property-card__link">Arrange a sky tour</a>
+            </div>
+          </article>
+          <article class="property-card card">
+            <div class="property-card__image-wrapper">
+              <img src="./images/image.png" alt="Secluded forest residence with large windows">
+              <div class="property-card__badges">
+                <span class="chip chip--soft">Forest</span>
+                <span class="chip chip--soft">Retreat</span>
+              </div>
+            </div>
+            <div class="property-card__body">
+              <p class="property-card__location">Kyoto Hills, Japan</p>
+              <h3 class="property-card__title">Oku Sanctuary House</h3>
+              <ul class="property-card__meta">
+                <li>3 beds</li>
+                <li>3 baths</li>
+                <li>410 m²</li>
+              </ul>
+              <p class="property-card__price">From ¥420M</p>
+              <a href="#cta" class="property-card__link">Request discreet viewing</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section section--why fade-in-up" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Beyond brokerage</p>
+          <h2 id="why-title" class="section__title">A cinematic, end‑to‑end buying experience</h2>
+          <p class="section__subtitle">From the first private viewing to the first night in your new home, every detail is orchestrated for discretion and ease.</p>
+        </header>
+        <div class="why-grid">
+          <article class="why-item card">
+            <div class="why-item__icon"></div>
+            <h3 class="why-item__title">Curated portfolio</h3>
+            <p class="why-item__text">We work with a closed list of architects and developers, presenting only homes that meet our design and privacy standards.</p>
+          </article>
+          <article class="why-item card">
+            <div class="why-item__icon"></div>
+            <h3 class="why-item__title">Turnkey ownership</h3>
+            <p class="why-item__text">Legal, financing, inspection, and furnishing handled by a dedicated specialist, with weekly progress reports.</p>
+          </article>
+          <article class="why-item card">
+            <div class="why-item__icon"></div>
+            <h3 class="why-item__title">Lifelong concierge</h3>
+            <p class="why-item__text">From staffing and dining to yacht moorings and memberships, our in‑house concierge keeps your residence guest‑ready year‑round.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--testimonials fade-in-up" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Client stories</p>
+          <h2 id="testimonials-title" class="section__title">Homes that changed how they live</h2>
+        </header>
+        <div class="testimonials">
+          <div class="testimonials__track">
+            <article class="testimonial-card card">
+              <p class="testimonial-card__quote">"From the first midnight video call to the handover of keys, every step felt like it was designed just for us."</p>
+              <div class="testimonial-card__footer">
+                <img class="testimonial-card__avatar" src="./images/avatar-1.jpg" alt="Portrait of a client">
+                <div>
+                  <p class="testimonial-card__name">C. Laurent</p>
+                  <p class="testimonial-card__role">Acquired La Scogliera Sky Villa, Amalfi</p>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card card">
+              <p class="testimonial-card__quote">"They anticipated questions I did not know to ask—especially relocating our staff and arranging schooling."</p>
+              <div class="testimonial-card__footer">
+                <img class="testimonial-card__avatar" src="./images/avatar-2.jpg" alt="Portrait of a client">
+                <div>
+                  <p class="testimonial-card__name">M. Rahman</p>
+                  <p class="testimonial-card__role">Horizon Crown Penthouse, Dubai</p>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card card">
+              <p class="testimonial-card__quote">"The house feels like a private ryokan hidden in the hills. We arrive with carry‑ons; everything else is already there."</p>
+              <div class="testimonial-card__footer">
+                <img class="testimonial-card__avatar" src="./images/avatar-3.jpg" alt="Portrait of a client">
+                <div>
+                  <p class="testimonial-card__name">S. Ito</p>
+                  <p class="testimonial-card__role">Oku Sanctuary House, Kyoto</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section--about fade-in-up" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about">
+          <div class="about__media">
+            <img src="./images/image.png" alt="Interior of a modern luxury living room at dusk">
+          </div>
+          <div class="about__content">
+            <p class="eyebrow">Our perspective</p>
+            <h2 id="about-title" class="section__title">Architecture, light, and the life you imagine.</h2>
+            <p>Aurelia Estates was founded by architects, hoteliers, and former buyers who believed luxury homes should feel edited, not endless.</p>
+            <p>Today, our team operates in key coastal and alpine markets, limiting annual transactions to preserve attention and discretion for every client.</p>
+            <ul class="about__list">
+              <li>Presence in 12 cities across 4 continents.</li>
+              <li>Fewer than 60 homes represented at any time.</li>
+              <li>Dedicated relationship director for each family.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journal" class="section section--journal fade-in-up" aria-labelledby="journal-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Journal</p>
+          <h2 id="journal-title" class="section__title">Perspectives on place and design</h2>
+          <p class="section__subtitle">Quarterly stories, city guides, and conversations with the architects behind our homes.</p>
+        </header>
+        <div class="journal-grid">
+          <article class="journal-card card">
+            <div class="journal-card__body">
+              <p class="journal-card__tag">Essay</p>
+              <h3 class="journal-card__title">When a residence becomes a private resort</h3>
+              <p class="journal-card__excerpt">How owners are reimagining second homes as fully serviced retreats for extended stays.</p>
+            </div>
+          </article>
+          <article class="journal-card card">
+            <div class="journal-card__body">
+              <p class="journal-card__tag">Guide</p>
+              <h3 class="journal-card__title">Three coastal enclaves to watch in 2026</h3>
+              <p class="journal-card__excerpt">Our research team on the next generation of discreet seaside communities.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="section section--cta fade-in-up" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-banner card">
+          <div class="cta-banner__content">
+            <p class="eyebrow">Next step</p>
+            <h2 id="cta-title" class="cta-banner__title">Begin a confidential search for your next residence.</h2>
+            <p class="cta-banner__text">Share how you live today, and we will propose three cinematic homes within 48 hours—no obligation, no mailing lists.</p>
+          </div>
+          <div class="cta-banner__actions">
+            <a href="#cta" class="btn btn--primary">Request a private call</a>
+            <a href="#featured" class="btn btn--ghost">View available homes</a>
+            <p class="cta-banner__note">Response within 24 hours. Discretion guaranteed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="site-footer__logo-mark"></span>
+        <span class="site-footer__logo-text">Aurelia Estates</span>
+      </div>
+      <p class="site-footer__legal">&copy; <span id="footer-year"></span> Aurelia Estates. All rights reserved.</p>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="#about" class="site-footer__link">About</a>
+        <a href="#journal" class="site-footer__link">Journal</a>
+        <a href="#cta" class="site-footer__link">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
